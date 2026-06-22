@@ -1,8 +1,5 @@
 ---
 title: Anti-Shadow AI Secure Gateway
-emoji: 🛡️
-colorFrom: blue
-colorTo: indigo
 sdk: docker
 pinned: true
 short_description: Intercepts LLM API calls and auto-redacts sensitive data
