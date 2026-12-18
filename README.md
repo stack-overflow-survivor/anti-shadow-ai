@@ -1,10 +1,3 @@
----
-title: Anti-Shadow AI Secure Gateway
-sdk: docker
-pinned: true
-short_description: Intercepts LLM API calls and auto-redacts sensitive data
----
-
 # Anti Shadow AI Secure Gateway
 
 Middleware proxy that intercepts LLM API calls and redacts sensitive data before requests leave the network.
